@@ -1,0 +1,378 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Alien+Block&family=Baloo+Bhai+2:wght@400..800&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+h2{
+    color: white;
+    font-family: "Martel Sans", sans-serif;
+    margin: 30px 50px 10px 120px;
+    font-size: bolder;
+    
+}
+.main{
+    background-image: url("bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 70vh;
+    position: relative;
+    overflow: visible;
+}
+.main .box{
+    height: 70vh;
+    width: 100%;
+    opacity: 0.69;
+    background-color:black;
+    position: absolute;
+    top:0;
+}
+nav{
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    max-width: 60vw;
+    align-items: center;
+    height: 62px;
+}
+nav img{
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.hero{
+    font-family: "Martel Sans", sans-serif;
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    color: white;
+    text-align: center;
+    gap: 10px;
+    padding: 0 30px;
+}
+.hero div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.hero div input{
+    width: 380px;
+    height:56px;
+    padding: 0 16px;
+    background: rgba(22,22,22,0.7);
+    border: 1px solid gray;
+    color: white;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.hero div input::placeholder{
+    color: #b3b3b3;
+}
+.hero span{
+    display: block;
+
+}
+.hero> :first-child,
+.hero> :nth-child(2){
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 1.1;
+    text-align: center;
+}
+.hero >:nth-child(3){
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+.hero> :nth-child(4){
+    font-size: 15px;
+    font-weight: 300;
+    margin-top: 12px;
+    text-align: center;
+    
+}
+.curve{
+    position: absolute;
+    left: -10%;
+    bottom: -40px;
+    width: 120%;
+    height: 65px;
+    background: black;
+    
+
+    
+    border-top: 4px solid #ff2d55;
+    border-top-left-radius: 50% 100%;
+    border-top-right-radius: 50% 100%;
+    
+    
+}
+.curve::before{
+    content: "";
+    position: absolute;
+    left: 10%;
+    width: 80%;
+    top: -2px;
+    height: 15px;
+    background: #0066ff;
+    filter: blur(20px);
+    border-radius: 50%;
+    
+}
+
+.btn{
+    padding:  3px 8px;
+    font-weight: bold;
+    background-color: white ;
+}
+.btn-red{
+    background-color: red;
+    color: white;
+    padding: 10px 22px;
+    font-size: 31px;
+    border-radius: 6px;
+    
+    
+
+}
+.btn-red-sm{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+.movies{
+     display: flex;
+     gap: 50px;
+     overflow-x: auto;
+     padding: 0 10px 10px 100px;
+     scroll-behavior: smooth;
+}
+
+
+.card{
+    position: relative;
+    margin-left: 0;
+    margin-bottom: 0;
+    flex: 0 0 auto;
+}
+
+.card:first-child{
+    margin-left: 0;
+}
+.card img{
+    width: 170px;
+    border-radius: 12px;
+}
+.card span{
+    position: absolute;
+    left: -10px;
+    bottom: -15px;
+    font-size: 100px;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    font-weight: bold;
+}
+.trending{
+    position: relative;
+}
+.arrow{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 15px;
+    height: 98px;
+    background-color: rgb(78, 69, 69);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 10;
+}
+.left{
+left: 50;
+}
+.right{
+    right: 0;
+}
+
+    
+
+.reasons{
+    display: flex;
+    gap: 16px;
+    margin: 0 120px;
+
+}
+.reason-box{
+    width: 25%;
+    height: 230px;
+    padding: 25px;
+    background: linear-gradient(135deg,#192145,#210e20);
+    border-radius: 16px;
+    position: relative;
+}
+.reason-box h3{
+    font-family: "Martel Sans",sans-serif;
+    font-size: 24px;
+    margin-bottom: 15px;
+    line-height: 1.2;
+
+}
+.reason-box p{
+    font-family: "Martel Sans",sans-serif;
+    color: #b3b3b3;
+    font-size: 17px ;
+    line-height: 1.1;
+}
+.icon{
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+.faq{
+    width: 80%;
+    margin: auto;
+}
+.faq-box{
+    margin-bottom: 8px;
+}
+.faq-question{
+    background-color: #2d2d2d;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+}
+.faq-question button{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+
+}
+.faq-answer{
+    background-color: #2d2d2d;
+    padding: 25px;
+    font-size: 20px;
+    display: none;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 60px 10%;
+}
+.ready{
+    text-align: center;
+}
+.footer-email{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0 60px;
+}
+.footer-email input{
+    width: 100%;
+    max-width: 450px;
+    padding:18px;
+    background: transparent;
+    border: 1px solid gray;
+    color: white;
+}
+.footer-email button{
+    padding: 18px 25px;
+    background: red;
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.question{
+    margin-bottom: 30px;
+}
+.footer-links{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-links div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.footer-links a{
+    color: white;
+}
+
+.language{
+    margin-top: 50px;
+    padding: 10px 20px;
+    background: transparent;
+    color: white;
+    border: 1px solid gray;
+}
+.footer p:last-child{
+    margin-top: 30px;
+}
+@media(max-width:600px){
+    .footer-email{
+        flex-direction: column;
+        align-items: center;
+        
+    }
+    .footer-email input{
+        width:100%;
+        
+        box-sizing: border-box;
+    }
+    .footer-links{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+    
+    }
+    .language-select{
+        background: rgba(22,22,22,0.7);
+        color: white;
+        border: 1px solid gray;
+        padding: 8px 16px;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor: pointer;
+        position: relative;
+        z-index: 10;
+    }
+    .language-select option{
+        color: black;
+    }
+
